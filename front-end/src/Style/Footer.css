@@ -1,0 +1,217 @@
+/* ================= FOOTER MAIN ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Monsieur+La+Doulaise&family=Quintessential&display=swap');
+.footer {
+  background: linear-gradient(135deg, #1e1e2f, #6a11cb);
+  color: #ffffff;
+  padding: 50px 20px 30px;
+  text-align: center;
+}
+
+/* ================= FOOTER LAYOUT ================= */
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+/* ================= LEFT SECTION ================= */
+
+.footer-info {
+  flex: 1;
+  max-width: 420px;
+  text-align: left;
+}
+
+.brand-name {
+  font-family: var(--font-english-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.church-description {
+  font-size: 1rem;
+  opacity: 0.85;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  margin: 6px 0;
+}
+
+/* ================= SOCIAL ICONS ================= */
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.social-icons a {
+  font-size: 1.6rem;
+  color: #ffffff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffdd55;
+  transform: scale(1.15);
+}
+
+/* ================= MAP SECTION ================= */
+
+.footer-map {
+  flex: 1;
+  max-width: 450px;
+  height: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.footer-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ================= DEVELOPER TEAM SECTION ================= */
+
+.dev-team {
+  margin-top: 40px;
+  padding: 28px 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Divider */
+.dev-divider {
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 0 auto 14px;
+  background: linear-gradient(90deg, #ffdd55, #ffffff);
+  border-radius: 6px;
+}
+
+/* Credit text */
+.dev-credit {
+   font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 20px;
+}
+
+/* Developer cards container */
+.dev-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+/* Individual developer card */
+.dev-card {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Developer name */
+.dev-name {
+ font-family: "Lavishly Yours", cursive;
+  font-weight: 550;
+  font-style: normal;
+}
+
+/* Developer role */
+.dev-role {
+  font-size: 0.9rem;
+  color: #ffdd55;
+  margin-bottom: 14px;
+}
+
+/* Developer social links */
+.dev-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.dev-links a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #ffdd55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.15rem;
+  transition: all 0.3s ease;
+}
+
+.dev-links a:hover {
+  background: #ffdd55;
+  color: #1e1e2f;
+  transform: translateY(-3px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-info {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-map {
+    max-width: 100%;
+    height: 240px;
+  }
+}
+
+@media (max-width: 576px) {
+  .brand-name {
+    font-size: 1.7rem;
+  }
+
+  .dev-name {
+    font-size: 1.15rem;
+  }
+
+  .dev-role {
+    font-size: 0.85rem;
+  }
+}
+
+
+

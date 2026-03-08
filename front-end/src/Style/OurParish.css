@@ -1,0 +1,220 @@
+/* =========================
+   Page Wrapper
+========================= */
+.parish-container {
+  text-align: center;
+  margin: auto;
+  background-color: #f5f3f3;
+  padding: 20px;
+  padding-top: 140px;
+}
+
+/* =========================
+   Title
+========================= */
+.parish-title {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #003060;
+}
+
+/* =========================
+   FLEX LIST (Head & Subhead)
+========================= */
+.parish-members-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* =========================
+   GRID LIST (Members)
+========================= */
+.parish-council-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   Member Card
+========================= */
+.parish-member-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 280px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+  animation: parishFadeUp 0.9s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.parish-member-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* Stagger animation */
+.parish-member-card:nth-child(1) { animation-delay: 0.1s; }
+.parish-member-card:nth-child(2) { animation-delay: 0.2s; }
+.parish-member-card:nth-child(3) { animation-delay: 0.3s; }
+.parish-member-card:nth-child(4) { animation-delay: 0.4s; }
+
+/* =========================
+   Member Image
+========================= */
+.parish-member-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 14px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease;
+}
+
+@media (hover: hover) {
+  .parish-member-card:hover .parish-member-image {
+    transform: scale(1.08);
+  }
+}
+
+/* =========================
+   Member Name
+========================= */
+.parish-member-name {
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* =========================
+   Popup Overlay
+========================= */
+.parish-popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 15px;
+}
+
+/* =========================
+   Popup Content
+========================= */
+.parish-popup-content {
+  background: #f3eded;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  width: 100%;
+  max-width: 360px;
+  animation: popupZoom 0.4s ease;
+}
+
+/* Popup Image */
+.parish-popup-image {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+/* Close Button */
+.parish-close-btn {
+  margin-top: 18px;
+  padding: 9px 20px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.parish-close-btn:hover {
+  background: darkred;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes parishFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes popupZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   RESPONSIVE BREAKPOINTS
+========================= */
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+  .parish-members-list,
+  .parish-council-list {
+    max-width: 1400px;
+    gap: 40px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .parish-container {
+    padding-top: 120px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .parish-container {
+    padding-top: 100px;
+  }
+
+  .parish-members-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .parish-member-card {
+    max-width: 90%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .parish-container {
+    padding-top: 80px;
+  }
+
+  .parish-title {
+    margin-bottom: 25px;
+  }
+}

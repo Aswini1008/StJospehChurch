@@ -1,0 +1,155 @@
+/* ================= WRAPPER ================= */
+.ann-viewr {
+  padding-top: 130px;
+  padding-bottom: 60px;
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0b2c5d;
+  margin-bottom: 18px;
+  /* border-left: 5px solid #0d6efd; */
+  padding-left: 12px;
+}
+
+/* ================= ANNOUNCEMENT TICKER ================= */
+.announce-ticker {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 14px 0;
+  overflow: hidden;
+  border: 1px solid #dee2e6;
+}
+
+.ticker-track {
+  display: inline-block;
+  white-space: nowrap;
+  animation: ticker 22s linear infinite;
+  padding-left: 100%;
+}
+
+.announce-ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+.ticker-item {
+  display: inline-block;
+  margin-right: 80px;
+  font-size: 17px;
+  color: #222;
+}
+
+/* ================= EVENT GRID ================= */
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.event-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+}
+
+.event-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.event-body {
+  padding: 14px;
+}
+
+.event-title {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.event-date {
+  font-size: 13px;
+  color: #777;
+}
+
+/* ================= BADGES ================= */
+.badge-category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.badge-general { background:#0d6efd; }
+.badge-event { background:#dc3545; }
+.badge-meeting { background:#198754; }
+.badge-mass { background:#6f42c1; }
+.badge-festival { background:#fd7e14; }
+
+/* ================= DOCUMENT LIST ================= */
+.doc-list {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+}
+
+.doc-item {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+}
+
+.doc-item:last-child {
+  border-bottom: none;
+}
+
+.doc-title {
+  font-weight: 500;
+}
+
+.doc-item a {
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* ================= MODAL IMAGE ================= */
+.modal-view-img {
+  max-height: 85vh;
+  object-fit: contain;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 22px;
+  }
+
+  .event-img {
+    height: 150px;
+  }
+
+  .ticker-item {
+    font-size: 15px;
+  }
+}

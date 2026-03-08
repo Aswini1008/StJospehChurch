@@ -1,0 +1,106 @@
+/* ==============================
+   Admin Old Priest – Wrapper
+   ============================== */
+
+.old-pre {
+  margin-top: 250px;
+
+}
+
+/* ==============================
+   Priest Card
+   ============================== */
+
+.priest-card {
+  width: 100%;
+  max-width: 260px;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+/* ==============================
+   Priest Image (Circular)
+   ============================== */
+
+.priest-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 12px auto;
+  border: 3px solid #f0f0f0;
+}
+
+/* ==============================
+   Text Styling
+   ============================== */
+
+.priest-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.priest-period {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.priest-desc {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+  max-width: 220px;
+  margin: 0 auto 10px auto;
+
+  word-break: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+
+  min-height: 48px; /* keeps equal card height */
+}
+
+/* ==============================
+   Action Buttons
+   ============================== */
+
+.priest-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* ==============================
+   Remove Any Hover / Animation
+   ============================== */
+
+.priest-card *,
+.priest-card *::before,
+.priest-card *::after {
+  transition: none !important;
+}
+
+/* ==============================
+   Responsive
+   ============================== */
+
+@media (max-width: 576px) {
+  .old-pre{
+    margin-top: 50px;
+  }
+  .priest-card {
+    max-width: 100%;
+  }
+
+  .priest-img {
+    width: 120px;
+    height: 120px;
+  }
+}

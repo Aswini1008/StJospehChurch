@@ -1,0 +1,80 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap');
+
+/* ================= MAIN CONTAINER ================= */
+.substation {
+  padding-top: 120px;
+  padding-bottom: 60px;
+}
+
+/* ================= HEADING ================= */
+.substation-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 3rem;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 0 1rem;
+}
+
+/* ================= IMAGE (DESKTOP DEFAULT) ================= */
+.substation-img {
+  width: 800px;          /* Desktop fixed size */
+  height: 750px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= EXTRA LARGE SCREENS ================= */
+@media (min-width: 1400px) {
+  .substation {
+    padding-top: 150px;
+  }
+
+  .substation-img {
+    max-width: 1000px;
+  }
+}
+
+/* ================= TABLETS ================= */
+@media (max-width: 992px) {
+  .substation {
+    padding-top: 100px;
+  }
+
+  .substation-heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .substation-img {
+    width: 100%;
+    max-width: 90%;
+    height: auto;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 576px) {
+  .substation {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+
+  .substation-heading {
+    font-size: 1.6rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .substation-img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+}
